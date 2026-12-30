@@ -68,8 +68,7 @@ export default function App() {
 
     const serviceName = service === 'taxi' ? text.taxi : text.delivery;
 
-    const message = `
-ALE VINI EKSPRES
+    const message = `ALE VINI EKSPRES
 Nouvo demann sèvis
 
 Sèvis: ${serviceName}
@@ -79,8 +78,7 @@ Depa / Ramassage: ${form.pickup}
 Destinasyon: ${form.destination}
 Dat: ${form.date}
 Lè: ${form.time}
-Detay: ${form.details}
-    `;
+Detay: ${form.details}`;
 
     window.open(
       `https://wa.me/${number}?text=${encodeURIComponent(message)}`,
@@ -94,7 +92,7 @@ Detay: ${form.details}
         <div className="brand">
           <div className="logo">AV</div>
           <div>
-            <h1>ALE VINI <span>EKSPRES</span></h1>
+            <h1>ALE VINI EKSPRES</h1>
             <p>{text.slogan}</p>
           </div>
         </div>
