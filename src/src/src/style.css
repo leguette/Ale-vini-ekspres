@@ -1,0 +1,229 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6f5;
+  color: #18352d;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+.header {
+  background: #075b43;
+  color: white;
+  padding: 22px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  background: #f7bd32;
+  color: #075b43;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.brand h1 {
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.brand h1 span {
+  color: #ffd15a;
+}
+
+.brand p {
+  font-size: 12px;
+  margin-top: 6px;
+  color: #e2f4ed;
+}
+
+.languages {
+  display: flex;
+  gap: 8px;
+}
+
+.languages button {
+  border: 1px solid white;
+  border-radius: 8px;
+  padding: 9px 12px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #07835d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.hero h2 {
+  font-size: clamp(28px, 5vw, 42px);
+  margin: 14px 0;
+}
+
+.hero p {
+  color: #64766f;
+  line-height: 1.6;
+}
+
+.booking {
+  max-width: 650px;
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(0,0,0,.07);
+}
+
+.service-choice {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.service-choice button {
+  padding: 16px 10px;
+  border: 2px solid #e1eae5;
+  border-radius: 12px;
+  background: white;
+  color: #075b43;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.service-choice button.active {
+  background: #075b43;
+  color: white;
+  border-color: #075b43;
+}
+
+form label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 15px 0 7px;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #d5e0da;
+  border-radius: 9px;
+  outline: none;
+  background: #fbfdfc;
+}
+
+form input:focus, form textarea:focus {
+  border-color: #07835d;
+}
+
+form textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.two-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 18px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: #087f5b;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #056747;
+}
+
+.submit.second {
+  background: #20a85a;
+}
+
+.note {
+  text-align: center;
+  color: #718078;
+  font-size: 12px;
+  margin-top: 17px;
+  line-height: 1.5;
+}
+
+footer {
+  background: #063d30;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+
+footer p {
+  margin-top: 8px;
+  color: #c7e0d5;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 18px;
+  }
+
+  .brand h1 {
+    font-size: 19px;
+  }
+
+  main {
+    padding: 30px 14px;
+  }
+
+  .booking {
+    padding: 19px;
+  }
+
+  .two-fields {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
