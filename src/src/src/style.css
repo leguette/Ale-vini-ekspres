@@ -5,14 +5,26 @@
   padding: 0;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  background: #f2f6f5;
+:root {
+  font-family: Arial, Helvetica, sans-serif;
   color: #18352d;
+  background: #f3f7f5;
 }
 
-button, input, textarea {
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f3f7f5;
+}
+
+button,
+input,
+textarea {
   font: inherit;
+}
+
+button {
+  cursor: pointer;
 }
 
 .header {
@@ -24,6 +36,7 @@ button, input, textarea {
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
 }
 
 .brand {
@@ -33,14 +46,14 @@ button, input, textarea {
 }
 
 .logo {
-  width: 55px;
-  height: 55px;
-  border-radius: 15px;
+  width: 58px;
+  height: 58px;
+  border-radius: 16px;
   background: #f7bd32;
   color: #075b43;
   display: grid;
   place-items: center;
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 900;
 }
 
@@ -49,42 +62,44 @@ button, input, textarea {
   letter-spacing: 1px;
 }
 
-.brand h1 span {
-  color: #ffd15a;
-}
-
 .brand p {
   font-size: 12px;
-  margin-top: 6px;
+  margin-top: 7px;
   color: #e2f4ed;
 }
 
 .languages {
   display: flex;
-  gap: 8px;
+  gap: 9px;
 }
 
 .languages button {
   border: 1px solid white;
-  border-radius: 8px;
-  padding: 9px 12px;
+  border-radius: 9px;
+  padding: 10px 14px;
   background: transparent;
   color: white;
-  cursor: pointer;
+  font-weight: bold;
+}
+
+.languages button:hover {
+  background: #ffffff;
+  color: #075b43;
 }
 
 main {
   max-width: 1050px;
   margin: auto;
-  padding: 45px 20px;
+  padding: 48px 20px;
 }
 
 .hero {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 32px;
 }
 
 .eyebrow {
+  display: inline-block;
   color: #07835d;
   font-size: 12px;
   font-weight: bold;
@@ -92,22 +107,23 @@ main {
 }
 
 .hero h2 {
-  font-size: clamp(28px, 5vw, 42px);
-  margin: 14px 0;
+  font-size: clamp(28px, 5vw, 43px);
+  margin: 15px 0;
+  color: #075b43;
 }
 
 .hero p {
   color: #64766f;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 .booking {
   max-width: 650px;
   margin: auto;
-  padding: 28px;
+  padding: 30px;
   background: white;
-  border-radius: 18px;
-  box-shadow: 0 10px 35px rgba(0,0,0,.07);
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.07);
 }
 
 .service-choice {
@@ -118,13 +134,13 @@ main {
 }
 
 .service-choice button {
-  padding: 16px 10px;
+  padding: 17px 10px;
   border: 2px solid #e1eae5;
   border-radius: 12px;
   background: white;
   color: #075b43;
   font-weight: bold;
-  cursor: pointer;
+  transition: 0.2s;
 }
 
 .service-choice button.active {
@@ -133,28 +149,37 @@ main {
   border-color: #075b43;
 }
 
+.service-choice button:hover {
+  border-color: #07835d;
+}
+
 form label {
   display: block;
   font-size: 14px;
   font-weight: bold;
-  margin: 15px 0 7px;
+  margin: 16px 0 8px;
+  color: #24483b;
 }
 
-form input, form textarea {
+form input,
+form textarea {
   width: 100%;
-  padding: 13px;
+  padding: 14px;
   border: 1px solid #d5e0da;
-  border-radius: 9px;
+  border-radius: 10px;
   outline: none;
   background: #fbfdfc;
+  color: #18352d;
 }
 
-form input:focus, form textarea:focus {
+form input:focus,
+form textarea:focus {
   border-color: #07835d;
+  box-shadow: 0 0 0 3px rgba(7, 131, 93, 0.10);
 }
 
 form textarea {
-  min-height: 90px;
+  min-height: 100px;
   resize: vertical;
 }
 
@@ -167,41 +192,46 @@ form textarea {
 .submit {
   width: 100%;
   margin-top: 18px;
-  padding: 15px;
+  padding: 16px;
   border: none;
-  border-radius: 10px;
+  border-radius: 11px;
   background: #087f5b;
   color: white;
   font-weight: bold;
-  cursor: pointer;
+  transition: 0.2s;
 }
 
 .submit:hover {
   background: #056747;
+  transform: translateY(-1px);
 }
 
 .submit.second {
   background: #20a85a;
 }
 
+.submit.second:hover {
+  background: #168844;
+}
+
 .note {
   text-align: center;
   color: #718078;
   font-size: 12px;
-  margin-top: 17px;
-  line-height: 1.5;
+  margin-top: 18px;
+  line-height: 1.6;
 }
 
 footer {
   background: #063d30;
   color: white;
   text-align: center;
-  padding: 25px;
+  padding: 28px 20px;
   font-size: 13px;
 }
 
 footer p {
-  margin-top: 8px;
+  margin-top: 9px;
   color: #c7e0d5;
 }
 
@@ -214,12 +244,25 @@ footer p {
     font-size: 19px;
   }
 
+  .brand p {
+    max-width: 220px;
+    line-height: 1.5;
+  }
+
+  .languages {
+    width: 100%;
+  }
+
+  .languages button {
+    flex: 1;
+  }
+
   main {
     padding: 30px 14px;
   }
 
   .booking {
-    padding: 19px;
+    padding: 20px;
   }
 
   .two-fields {
